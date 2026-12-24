@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://guest119.github.io/emberhorn-dungeons/sitemap.xml
